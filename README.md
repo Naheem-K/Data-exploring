@@ -60,9 +60,8 @@ The dataset contains information about various medical attributes such as:
 
 ---
 
-## 📂 Project Structure
 
 ## 📌 Conclusion
 
 - Through this EDA, we’ve identified several health indicators that show a strong relationship with heart disease. This analysis
-- can serve as a foundation for predictive modeling or machine learning approaches to detect potential heart attacks early.
+ can serve as a foundation for predictive modeling or machine learning approaches to detect potential heart attacks early.
